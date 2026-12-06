@@ -38,5 +38,4 @@ Migration examples (old → new APIs) are in the README.
 
 ## Open issues
 - `PackageValidationBaselineVersion` is still 2.4.0 although 2.5.0 is released; the csproj comment says to bump it after each release.
-- DeviceDescriptor still references OneDevice.Framework 2.4.0.
 - `PropertyHandlers` logs through the static Serilog `Log`, while `PollingDataSource` takes an `ILogger` (Microsoft.Extensions.Logging). Two logging approaches in one package.
